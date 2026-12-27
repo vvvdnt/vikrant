@@ -36,7 +36,7 @@ export const PROFILE = {
   linkedin: 'https://www.linkedin.com/in/vvvdnt/',
   resumePdfPath: '/resume.pdf',
   summary:
-    'Computer Science and Business Systems undergraduate with a builder-first track record across full-stack AI agent platforms, production React frontends, client-side computer vision, and real-time embedded DSP on ESP32-S3. Focused on architecting and shipping end-to-end systems under tight hackathon and engineering deadlines.',
+    'Computer Science and Business Systems undergraduate with a builder-first track record across real-time 6-DOF flight simulation, full-stack AI agent platforms, production React frontends, client-side computer vision, and embedded DSP on ESP32-S3. Focused on architecting and shipping end-to-end systems under tight hackathon and engineering deadlines.',
 }
 
 export const EXPERIENCE = {
@@ -57,8 +57,26 @@ export const EDUCATION = {
 
 export const PROJECTS: ProjectItem[] = [
   {
-    id: 'vegank',
+    id: 'vrodh',
     index: '01',
+    name: 'VRODH',
+    tagline: '6-DOF STOBAR Carrier Recovery Simulator & Predictive ACLS',
+    context: 'Aerospace & Real-Time Simulation',
+    repoOwner: 'vvvdnt',
+    repoName: 'VRODH',
+    repoUrl: 'https://github.com/vvvdnt/VRODH',
+    metrics: '60 Hz JSBSim core · 100% SS5 Wire #2/#3 capture · 76.6% lower dispersion',
+    bullets: [
+      'Engineered a 60 Hz FastAPI + WebSocket simulation core integrating JSBSim 6-DOF fighter dynamics, PI+D Fly-By-Wire control, Sea State 3–5 deck kinematics, 4-wire arrestment physics, and a perspective-projected HTML5 Canvas Fighter HUD / IFLOLS meatball with an automated 5-phase LSO grader.',
+      'Built an intercept-time predictive Deck-Motion Compensation (ACLS) controller validated across 300 paired 6-DOF approaches, raising Sea State 5 Wire #2/#3 capture from 56.0% to 100.0%, cutting touchdown dispersion (σs) by 76.6% (12.05 m → 2.82 m), and nearly tripling worst-case ramp clearance (+0.78 m → +2.20 m).',
+    ],
+    stack: ['Python', 'JSBSim', 'FastAPI', 'WebSockets', 'React', 'TypeScript', 'HTML5 Canvas', 'NumPy', 'SciPy'],
+    fallbackReadme:
+      '# VRODH\n\nReal-time 6-DOF STOBAR carrier recovery simulator modeling naval fighter approaches onto an INS Vikrant-class pitching flight deck across Sea States 3–5, pairing a 60 Hz FastAPI + JSBSim backend with an HTML5 Canvas Fighter HUD, automated 5-phase LSO grader, and predictive ACLS benchmark.',
+  },
+  {
+    id: 'vegank',
+    index: '02',
     name: 'VEGANK',
     tagline: 'Zero-Hardware Highway Speed-Trap Auditor & Perceptual Calming Generator',
     context: 'Safer Speeds Hackathon',
@@ -76,7 +94,7 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     id: 'vektar',
-    index: '02',
+    index: '03',
     name: 'VEKTAR',
     tagline: 'Volumetric Surgical Navigator · Client-Side Computer Vision',
     context: 'Touchless Medical Imaging HUD',
@@ -95,7 +113,7 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     id: 'vonix',
-    index: '03',
+    index: '04',
     name: 'VONIX',
     tagline: 'Real-Time Embedded Acoustic TDOA Radar on ESP32-S3',
     context: 'ESP32-S3 & C++17 DSP',
@@ -113,7 +131,7 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     id: 'monetra',
-    index: '04',
+    index: '05',
     name: 'MONETRA',
     tagline: 'Financial Intelligence & Living Money Model',
     context: "Agentic AI Hackathon '26 · Product Space",
@@ -131,7 +149,7 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     id: 'forgex',
-    index: '05',
+    index: '06',
     name: 'ForgeX',
     tagline: 'Autonomous AI Developer Workflow Platform',
     context: 'Agentware 72-Hour Hackathon',
@@ -147,24 +165,6 @@ export const PROJECTS: ProjectItem[] = [
     fallbackReadme:
       '# ForgeX\n\nAutonomous AI developer workflow platform automating code review, PR analysis, build log diagnosis, sandboxed test generation, and incident triage.',
   },
-  {
-    id: 'vulcan-armory',
-    index: '06',
-    name: 'Vulcan Armory',
-    tagline: 'Production E-Commerce Storefront for Tactical Gear',
-    context: 'SkillMe Frontend Virtual Internship',
-    repoOwner: 'vvvdnt',
-    repoName: 'Vulcan-Armory',
-    repoUrl: 'https://github.com/vvvdnt/Vulcan-Armory',
-    metrics: 'Context API state · localStorage sync · Regex checkout pipeline',
-    bullets: [
-      'Architected a routed React 18 & Vite storefront with dynamic asset detail pages (/product/:id), centralized CartContext state, and automatic cross-session localStorage persistence.',
-      'Implemented dynamic JSON inventory fetching, live search/category catalog filtering, and controlled regex-validated checkout with randomized order clearance IDs.',
-    ],
-    stack: ['React 18', 'Vite', 'React Router v6', 'Context API', 'CSS Grid / Flexbox'],
-    fallbackReadme:
-      '# Vulcan Armory\n\nHigh-contrast dark monochrome e-commerce storefront built with React 18, Vite, React Router v6, and Context API with localStorage cart persistence.',
-  },
 ]
 
 export const SKILLS: SkillGroup[] = [
@@ -174,11 +174,11 @@ export const SKILLS: SkillGroup[] = [
   },
   {
     label: 'Frontend & Web',
-    items: ['React 18/19', 'Vite', 'React Router v6', 'Context API', 'Tailwind CSS', 'Leaflet', 'Recharts', 'Framer Motion'],
+    items: ['React 18/19', 'Vite', 'React Router v6', 'Context API', 'Tailwind CSS', 'HTML5 Canvas', 'Leaflet', 'Recharts', 'Framer Motion'],
   },
   {
     label: 'Backend & AI',
-    items: ['FastAPI', 'SQLAlchemy', 'Pydantic', 'SQLite', 'NumPy', 'SciPy', 'Shapely', 'Pandas', 'ReportLab', 'MediaPipe (WASM)', 'GitHub REST API'],
+    items: ['FastAPI', 'WebSockets', 'JSBSim', 'SQLAlchemy', 'Pydantic', 'SQLite', 'NumPy', 'SciPy', 'Shapely', 'Pandas', 'ReportLab', 'MediaPipe (WASM)', 'GitHub REST API'],
   },
   {
     label: 'Embedded & Tools',
@@ -192,13 +192,24 @@ export const SKILLS: SkillGroup[] = [
 
 export const CREDENTIALS: CredentialItem[] = [
   {
+    title: 'Frontend Engineer Internship (Certificate of Achievement)',
+    issuer: 'SkillMe',
+    date: 'Nov 23 – Dec 23, 2026',
+    credentialId: 'SM-ADEE-94D8-3A34',
+  },
+  {
+    title: 'Machine Learning Essentials for Business & Technical Decision Makers',
+    issuer: 'AWS Training & Certification',
+    date: 'Dec 17, 2026',
+  },
+  {
     title: 'AI for Product Managers',
     issuer: 'Product Space',
     date: 'Dec 16, 2026',
     credentialId: 'PSCERT-C-0Z3150',
   },
   {
-    title: 'Agentware 2026 (72-Hour Hackathon)',
+    title: 'Agentware 2026 (72-Hour Agent Hackathon)',
     issuer: 'Hackathon Raptors',
     date: 'Nov 27–30, 2026',
     credentialId: 'AW-2026-526-16C3',
@@ -207,7 +218,7 @@ export const CREDENTIALS: CredentialItem[] = [
     title: "Agentic AI Hackathon '26",
     issuer: 'Product Space',
     date: 'Nov 24, 2026',
-    credentialId: 'PSCERT-E1001886170428',
+    credentialId: 'PSCERT-E100188G170428',
   },
   {
     title: 'GITVERSE: Hands-On Git & GitHub Workshop',
